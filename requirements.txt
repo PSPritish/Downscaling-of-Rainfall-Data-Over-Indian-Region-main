@@ -1,0 +1,10 @@
+xarray
+netcdf4
+scipy
+matplotlib
+numpy
+pandas
+tensorflow
+basemap
+scikit-learn
+seaborn

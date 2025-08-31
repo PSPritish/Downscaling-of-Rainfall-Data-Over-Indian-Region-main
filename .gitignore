@@ -1,0 +1,5 @@
+/yearlyData/*
+/data/*
+
+*.nc
+*.h5
